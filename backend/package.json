@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node initiate && node index.js",
+    "dev": "node initiate && nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npm i"
+    "build": "node initiate && npm i"
   },
   "keywords": [],
   "author": "",
